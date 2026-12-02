@@ -11,7 +11,13 @@ public class Program
 
         IList<Item> items = new List<Item>
         {
+            new Item {Name = "Sulfuras, Hand of Ragnaros", SellIn = 2, Quality = 10},
+            new Item {Name = "Some other Item", SellIn = 2, Quality = 10},
+            new Item {Name = "", SellIn = 2, Quality = 10},
             new Item {Name = "Aged Brie", SellIn = 2, Quality = 0},
+            new Item {Name = "Backstage passes to a TAFKAL80ETC concert", SellIn = 2, Quality = 0},
+            new Item {Name = "Backstage passes to a TAFKAL80ETC concert", SellIn = 12, Quality = 0},
+            new Item {Name = "Backstage passes to a TAFKAL80ETC concert", SellIn = 2, Quality = 30},
         };
 
         var app = new GildedRose(items);

@@ -20,7 +20,7 @@ public class ApprovalTest
         Console.SetOut(new StringWriter(fakeOutput));
         Console.SetIn(new StringReader($"a{Environment.NewLine}"));
 
-        Program.Main(new string[] { "1" });
+        Program.Main(new string[] { "30" });
 
         return Verifier.Verify(fakeOutput.ToString());
     }

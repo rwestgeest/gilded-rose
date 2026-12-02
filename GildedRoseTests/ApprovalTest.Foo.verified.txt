@@ -1,9 +1,311 @@
 ﻿OMGHAI!
 -------- day 0 --------
 name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, 2, 10
+, 2, 10
 Aged Brie, 2, 0
+Backstage passes to a TAFKAL80ETC concert, 2, 0
+Backstage passes to a TAFKAL80ETC concert, 12, 0
+Backstage passes to a TAFKAL80ETC concert, 2, 30
 
 -------- day 1 --------
 name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, 1, 9
+, 1, 9
 Aged Brie, 1, 1
+Backstage passes to a TAFKAL80ETC concert, 1, 3
+Backstage passes to a TAFKAL80ETC concert, 11, 1
+Backstage passes to a TAFKAL80ETC concert, 1, 33
+
+-------- day 2 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, 0, 8
+, 0, 8
+Aged Brie, 0, 2
+Backstage passes to a TAFKAL80ETC concert, 0, 6
+Backstage passes to a TAFKAL80ETC concert, 10, 2
+Backstage passes to a TAFKAL80ETC concert, 0, 36
+
+-------- day 3 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -1, 6
+, -1, 6
+Aged Brie, -1, 4
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, 9, 4
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+
+-------- day 4 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -2, 4
+, -2, 4
+Aged Brie, -2, 6
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, 8, 6
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+
+-------- day 5 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -3, 2
+, -3, 2
+Aged Brie, -3, 8
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, 7, 8
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+
+-------- day 6 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -4, 0
+, -4, 0
+Aged Brie, -4, 10
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, 6, 10
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+
+-------- day 7 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -5, 0
+, -5, 0
+Aged Brie, -5, 12
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, 5, 12
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+
+-------- day 8 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -6, 0
+, -6, 0
+Aged Brie, -6, 14
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, 4, 15
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+
+-------- day 9 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -7, 0
+, -7, 0
+Aged Brie, -7, 16
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, 3, 18
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+
+-------- day 10 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -8, 0
+, -8, 0
+Aged Brie, -8, 18
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, 2, 21
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+
+-------- day 11 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -9, 0
+, -9, 0
+Aged Brie, -9, 20
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, 1, 24
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+
+-------- day 12 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -10, 0
+, -10, 0
+Aged Brie, -10, 22
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, 0, 27
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+
+-------- day 13 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -11, 0
+, -11, 0
+Aged Brie, -11, 24
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+
+-------- day 14 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -12, 0
+, -12, 0
+Aged Brie, -12, 26
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+
+-------- day 15 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -13, 0
+, -13, 0
+Aged Brie, -13, 28
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+
+-------- day 16 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -14, 0
+, -14, 0
+Aged Brie, -14, 30
+Backstage passes to a TAFKAL80ETC concert, -14, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -14, 0
+
+-------- day 17 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -15, 0
+, -15, 0
+Aged Brie, -15, 32
+Backstage passes to a TAFKAL80ETC concert, -15, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -15, 0
+
+-------- day 18 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -16, 0
+, -16, 0
+Aged Brie, -16, 34
+Backstage passes to a TAFKAL80ETC concert, -16, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -16, 0
+
+-------- day 19 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -17, 0
+, -17, 0
+Aged Brie, -17, 36
+Backstage passes to a TAFKAL80ETC concert, -17, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -17, 0
+
+-------- day 20 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -18, 0
+, -18, 0
+Aged Brie, -18, 38
+Backstage passes to a TAFKAL80ETC concert, -18, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -18, 0
+
+-------- day 21 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -19, 0
+, -19, 0
+Aged Brie, -19, 40
+Backstage passes to a TAFKAL80ETC concert, -19, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -19, 0
+
+-------- day 22 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -20, 0
+, -20, 0
+Aged Brie, -20, 42
+Backstage passes to a TAFKAL80ETC concert, -20, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -20, 0
+
+-------- day 23 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -21, 0
+, -21, 0
+Aged Brie, -21, 44
+Backstage passes to a TAFKAL80ETC concert, -21, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -21, 0
+
+-------- day 24 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -22, 0
+, -22, 0
+Aged Brie, -22, 46
+Backstage passes to a TAFKAL80ETC concert, -22, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -22, 0
+
+-------- day 25 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -23, 0
+, -23, 0
+Aged Brie, -23, 48
+Backstage passes to a TAFKAL80ETC concert, -23, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -23, 0
+
+-------- day 26 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -24, 0
+, -24, 0
+Aged Brie, -24, 50
+Backstage passes to a TAFKAL80ETC concert, -24, 0
+Backstage passes to a TAFKAL80ETC concert, -14, 0
+Backstage passes to a TAFKAL80ETC concert, -24, 0
+
+-------- day 27 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -25, 0
+, -25, 0
+Aged Brie, -25, 50
+Backstage passes to a TAFKAL80ETC concert, -25, 0
+Backstage passes to a TAFKAL80ETC concert, -15, 0
+Backstage passes to a TAFKAL80ETC concert, -25, 0
+
+-------- day 28 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -26, 0
+, -26, 0
+Aged Brie, -26, 50
+Backstage passes to a TAFKAL80ETC concert, -26, 0
+Backstage passes to a TAFKAL80ETC concert, -16, 0
+Backstage passes to a TAFKAL80ETC concert, -26, 0
+
+-------- day 29 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -27, 0
+, -27, 0
+Aged Brie, -27, 50
+Backstage passes to a TAFKAL80ETC concert, -27, 0
+Backstage passes to a TAFKAL80ETC concert, -17, 0
+Backstage passes to a TAFKAL80ETC concert, -27, 0
+
+-------- day 30 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 2, 10
+Some other Item, -28, 0
+, -28, 0
+Aged Brie, -28, 50
+Backstage passes to a TAFKAL80ETC concert, -28, 0
+Backstage passes to a TAFKAL80ETC concert, -18, 0
+Backstage passes to a TAFKAL80ETC concert, -28, 0
 
