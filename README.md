@@ -33,13 +33,16 @@ dotnet build
 dotnet test
 ```
 
-Expected starting position: **1 test passes, 2 fail**. Those failures are deliberate placeholders:
+Expected starting position on this branch: **1 test, and it fails** because nothing is approved yet.
 
 | Test | Status | Why |
 |---|---|---|
-| `GildedRoseTest.foo` | fails | asserts the name is `"fixme"` (a reminder to write real tests) |
-| `ApprovalTest.Foo` | fails | no approved file exists yet |
-| `ApprovalTest.ThirtyDays` | passes | golden master of 30 days of the sample program output |
+| `ApprovalTest.Foo` | fails | runs the program for **one day** and verifies the output, but no approved file exists yet |
+
+Your first job is the approval flow itself: look at `ApprovalTest.Foo.received.txt`, decide if it is
+correct, and approve it by copying it over `ApprovalTest.Foo.verified.txt`. Then work out what
+else you need to cover before you dare to refactor (coverage can tell you where you are not done,
+not when you are).
 
 Run the console app for 10 days:
 
@@ -51,9 +54,8 @@ dotnet run --project GildedRose -- 10
 
 1. **Understand (10 min)**: Read the requirements and skim `GildedRose.cs`. Don't change anything yet.
 2. **Get tests in place (20 min)**: Replace the placeholder tests. Pick a strategy (or try both in separate rounds):
-   - *Golden master / approval tests*: Verify already gives you one (`ThirtyDays`). Check its
-     coverage and mutation resistance. Is it enough? Extend it with every item type, with
-     `SellIn` values around 0, 5, 6, 10, 11, and `Quality` around 0, 49, 50.
+   - *Golden master / approval tests*: build on `Foo`. Which items and which `SellIn` / `Quality`
+     values do you need? Think about the boundaries around 0, 5, 6, 10, 11 and 0, 49, 50.
    - *Characterization tests*: One small `[Theory]` per rule in the requirements.
 3. **Refactor in tiny steps (40 min)**: Run the tests after every step. Ideas:
    extract method, replace nested conditionals with guard clauses, introduce a
