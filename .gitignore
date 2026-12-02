@@ -301,3 +301,6 @@ __pycache__/
 
 # Verify approval test output
 *.received.*
+
+# Stryker.NET output
+StrykerOutput/
